@@ -15,18 +15,6 @@ The goal of this project is to develop a simple, user-friendly calculator applic
 
 The project also demonstrates fundamental software development concepts, including event handling, conditional logic, methods, and state management.
 
-## 📊 Dataset
-
-This project does not require an external dataset.
-
-All numerical inputs are provided directly by the user through:
-
-- Graphical calculator buttons.
-- Keyboard input.
-- Numeric keypad.
-
-The application processes the entered values in real time and displays the calculation results.
-
 ## 🛠️ Project Workflow
 
 1. **User Input:** The user enters numbers using the calculator interface or keyboard.
@@ -36,31 +24,6 @@ The application processes the entered values in real time and displays the calcu
 5. **Result Display:** The calculated result is displayed in the main text field.
 6. **Status Update:** The application updates the status label to show the current operation or result.
 7. **Error Handling:** Division by zero is handled by displaying an error message.
-
-## 🤖 Models
-
-This project does not use Machine Learning or Deep Learning models.
-
-Instead, it implements a simple arithmetic calculation engine using C# methods and conditional logic.
-
-**Main Application Components:**
-
-- `currentValue`: Stores the first numerical value.
-- `currentOperator`: Stores the selected arithmetic operator.
-- `isNewEntry`: Tracks whether a new number should be entered.
-- `Calculate()`: Performs the selected arithmetic operation.
-- `numbers_Click()`: Handles numerical button interactions.
-- `Operators_Click()`: Handles arithmetic operator selection.
-- `Form1_KeyDown()`: Processes keyboard input.
-
-**Supported Arithmetic Operations:**
-
-| Operator | Operation |
-|---|---|
-| `+` | Addition |
-| `-` | Subtraction |
-| `*` | Multiplication |
-| `/` | Division |
 
 ## 🏆 Results
 
